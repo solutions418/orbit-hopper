@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Orbit Hopper</string>
+    <string name="about">About</string>
+    <string name="close">Close</string>
+    <string name="game_description">Game area. Tap to launch the ship.</string>
+    <string name="tap_to_launch">Tap to launch</string>
+    <string name="tap_to_retry">Tap to play again</string>
+    <string name="how_to">Catch the next orbit up the screen</string>
+    <string name="best_score">Best %1$d</string>
+    <string name="new_best">New best!</string>
+    <string name="lost">Lost in space</string>
+    <string name="about_html"><![CDATA[Version %1$s<br><br>A one-tap arcade game. Tap to fly off your planet\'s orbit and catch the next one up the screen. Miss, and you drift off into space.<br><br><a href="https://github.com/solutions418/orbit-hopper">github.com/solutions418/orbit-hopper</a><br><br>Free software under the GNU GPL v3. No ads, no tracking, no network access.]]></string>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A blue planet and its orbit; the ship has just launched off it, trailing sparks, toward a small yellow planet. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.8"
+        android:scaleY="0.8"
+        android:translateX="1.5"
+        android:translateY="-1">
+    <path
+        android:fillColor="#224D96FF"
+        android:pathData="M29.50,62.00 a15.50,15.50 0 1,0 31.00,0 a15.50,15.50 0 1,0 -31.00,0" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#AAFFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:pathData="M25.00,62.00 a20.00,20.00 0 1,0 40.00,0 a20.00,20.00 0 1,0 -40.00,0" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#BBFFD93D"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M60.00,37.00 a10.00,10.00 0 1,0 20.00,0 a10.00,10.00 0 1,0 -20.00,0" />
+    <path
+        android:fillColor="#FF4D96FF"
+        android:pathData="M33.00,62.00 a12.00,12.00 0 1,0 24.00,0 a12.00,12.00 0 1,0 -24.00,0" />
+    <path
+        android:fillColor="#55FFFFFF"
+        android:pathData="M37.00,58.00 a4.50,4.50 0 1,0 9.00,0 a4.50,4.50 0 1,0 -9.00,0" />
+    <path
+        android:fillColor="#FF2F6BC4"
+        android:pathData="M46.80,66.00 a2.20,2.20 0 1,0 4.40,0 a2.20,2.20 0 1,0 -4.40,0" />
+    <path
+        android:fillColor="#FFFFD93D"
+        android:pathData="M64.50,37.00 a5.50,5.50 0 1,0 11.00,0 a5.50,5.50 0 1,0 -11.00,0" />
+    <path
+        android:fillColor="#557FE7FF"
+        android:pathData="M63.95,64.68 a0.90,0.90 0 1,0 1.80,0 a0.90,0.90 0 1,0 -1.80,0" />
+    <path
+        android:fillColor="#757FE7FF"
+        android:pathData="M64.09,63.24 a1.02,1.02 0 1,0 2.05,0 a1.02,1.02 0 1,0 -2.05,0" />
+    <path
+        android:fillColor="#957FE7FF"
+        android:pathData="M64.23,61.80 a1.15,1.15 0 1,0 2.30,0 a1.15,1.15 0 1,0 -2.30,0" />
+    <path
+        android:fillColor="#B57FE7FF"
+        android:pathData="M64.37,60.37 a1.27,1.27 0 1,0 2.55,0 a1.27,1.27 0 1,0 -2.55,0" />
+    <path
+        android:fillColor="#D57FE7FF"
+        android:pathData="M64.52,58.93 a1.40,1.40 0 1,0 2.80,0 a1.40,1.40 0 1,0 -2.80,0" />
+    <path
+        android:fillColor="#FFFF9500"
+        android:pathData="M65.12,53.38 L65.79,59.61 L68.66,54.04 Z" />
+    <path
+        android:fillColor="#FFF5FBFF"
+        android:pathData="M68.54,44.86 L62.58,53.93 L67.07,52.73 L70.83,55.46 Z" />
+    </group>
+</vector>
